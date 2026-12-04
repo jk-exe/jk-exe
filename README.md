@@ -3,11 +3,14 @@
 🌐 Building frontend applications using Angular and TypeScript.
 
 ☕ Practicing Java, OOP, Collections, Streams, and Functional Programming.
-🤖 Exploring AI Engineering, LLMs, RAG, Embeddings, and Vector Databases.
-🐳 Working with Docker and containerized application environments.
-🔄 Exploring asynchronous processing using RabbitMQ and Kafka.
-🎯 Focused on writing clean, maintainable, and scalable code. 
 
+🤖 Exploring AI Engineering, LLMs, RAG, Embeddings, and Vector Databases.
+
+🐳 Working with Docker and containerized application environments.
+
+🔄 Exploring asynchronous processing using RabbitMQ and Kafka.
+
+🎯 Focused on writing clean, maintainable, and scalable code. 
 <!---
 jk-exe/jk-exe is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
