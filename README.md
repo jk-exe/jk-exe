@@ -1,8 +1,10 @@
-- 👋 Hi, I’m 🎩 jaikishan kumar😎💀💀💀💀👽👽👽👽👽👽👽
-- 👀 I’m interested in programming❤🧡💛💚💙🤎
-- 🌱 I’m currently learning angular 
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ... 
+💻 Experienced in backend development using PHP, Laravel, and Lumen.
+🌐 Building frontend applications using Angular and TypeScript.
+☕ Practicing Java, OOP, Collections, Streams, and Functional Programming.
+🤖 Exploring AI Engineering, LLMs, RAG, Embeddings, and Vector Databases.
+🐳 Working with Docker and containerized application environments.
+🔄 Exploring asynchronous processing using RabbitMQ and Kafka.
+🎯 Focused on writing clean, maintainable, and scalable code. 
 
 <!---
 jk-exe/jk-exe is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
