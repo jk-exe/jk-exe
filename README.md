@@ -1,5 +1,7 @@
 💻 Experienced in backend development using PHP, Laravel, and Lumen.
+
 🌐 Building frontend applications using Angular and TypeScript.
+
 ☕ Practicing Java, OOP, Collections, Streams, and Functional Programming.
 🤖 Exploring AI Engineering, LLMs, RAG, Embeddings, and Vector Databases.
 🐳 Working with Docker and containerized application environments.
