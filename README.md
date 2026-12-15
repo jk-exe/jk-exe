@@ -1,34 +1,12 @@
 
+<p align="center">
+  <img
+    src="assets/github-profile-banner.png"
+    width="100%"
+    alt="Jaikishan Kumar - Developer Profile"
+  />
+</p>
 
-<!-- ═══════════════ HEADER ═══════════════ -->
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050505,50:101B2D,100:00FF9C&height=220&section=header&text=JK-EXE&fontSize=65&fontColor=00FF9C&fontAlignY=45&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=Initializing+Developer+Profile...;Full+Stack+Developer;PHP+%7C+Laravel+%7C+Angular+%7C+Java;Exploring+LLMs+%7C+RAG+%7C+AI+Agents;Building+Something+Awesome..." />
-
-</div>
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:301860,100:00C9FF\&height=200\&section=header\&text=Jai%20Kishan%20Kumar&fontSize=32\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;PHP+%7C+Laravel+%7C+Angular+%7C+Java;Building+AI-powered+Applications;Exploring+LLMs+%7C+RAG+%7C+Vector+Databases" />
-
-<br/>
-
-<img src="./assets/anime-developer.gif" width="350" alt="Anime developer coding animation" />
-
-<br/>
-
-**Full Stack Developer | AI Enthusiast | Problem Solver**
-
-
-
-
-
-</div>
-
----
 
 ## 👨‍💻 About Me
 
