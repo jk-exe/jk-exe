@@ -1,7 +1,7 @@
 
 <p align="center">
   <img
-    src="assets/Neon Matrix Developer Profile Banner.png"
+    src="assets/jaikishan_github_banner_300px.png"
     width="100%"
     alt="Jaikishan Kumar - Developer Profile"
   />
@@ -45,7 +45,10 @@ Hi! I'm **Jai Kishan Kumar**, a Full Stack Developer interested in building scal
   <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-005571?style=for-the-badge" />
 </p>
-<p> <img src="[https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square\&logo=rabbitmq\&logoColor=white)" /><img src="[https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logoColor=white](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square\&logoColor=white)" /> <img src="[https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square\&logo=googlegemini\&logoColor=white)" /> <img src="[https://img.shields.io/badge/REST_API-005571?style=flat-square](https://img.shields.io/badge/REST_API-005571?style=flat-square)" /> </p>
+<p> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square\&logo=rabbitmq\&logoColor=white />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square\&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square\&logo=googlegemini\&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" /> </p>
 
 ---
 
@@ -90,13 +93,26 @@ Hi! I'm **Jai Kishan Kumar**, a Full Stack Developer interested in building scal
 
 <div align="center">
 
-<img height="170" src="[https://github-readme-stats.vercel.app/api?username=jk-exe&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF](https://github-readme-stats.vercel.app/api?username=jk-exe\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF\&icon_color=00D9FF)" />
+<p align="center">
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=jk-exe&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF"
+  />
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jk-exe&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF"
+  />
+</p>
 
-<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jk-exe&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF](https://github-readme-stats.vercel.app/api/top-langs/?username=jk-exe\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D9FF)" />
+<br/>
 
-<br/><br/>
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=jk-exe&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF"
+    width="70%"
+  />
+</p>
 
-<img src="[https://streak-stats.demolab.com?user=jk-exe&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF](https://streak-stats.demolab.com?user=jk-exe\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D9FF\&fire=FF6B6B\&currStreakLabel=00D9FF)" width="70%" />
 
 </div>
 
@@ -106,7 +122,18 @@ Hi! I'm **Jai Kishan Kumar**, a Full Stack Developer interested in building scal
 
 <div align="center">
 
-<img src="[https://github-profile-trophy.vercel.app/?username=jk-exe&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&row=1](https://github-profile-trophy.vercel.app/?username=jk-exe\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=5\&row=1)" width="100%" />
+
+
+  
+<p align="center">
+  <img
+    src="https://gitshine.com/trophy?username=jk-exe&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&row=1"
+    width="100%"
+    alt="GitHub Achievements"
+  />
+</p>
+
+
 
 </div>
 
@@ -135,6 +162,6 @@ I'm always interested in connecting with developers, exploring new technologies,
 
 ### 💡 Code. Learn. Build. Innovate.
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:301860,100:090979&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C9FF,50:301860,100:090979\&height=100\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving\&color=0:00C9FF,50:301860,100:090979\&height=100\&section=footer" width="100%" />
 
 </div>
