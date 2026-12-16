@@ -1,7 +1,7 @@
 
 <p align="center">
   <img
-    src="assets/github-profile-banner.png"
+    src="assets/Neon Matrix Developer Profile Banner.png"
     width="100%"
     alt="Jaikishan Kumar - Developer Profile"
   />
